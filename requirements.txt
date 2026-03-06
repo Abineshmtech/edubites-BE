@@ -1,0 +1,12 @@
+Django>=6.0.3
+
+djangorestframework>=3.16.1
+
+django-cors-headers>=4.9.0
+
+mysqlclient>=2.2.8
+
+django-filter>=23.1
+
+# optional: for environment variable handling
+python-dotenv>=1.1.0
