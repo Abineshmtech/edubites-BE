@@ -1,27 +1,33 @@
-EduBites – College Student Portal
+EduBites – Backend
 
-EduBites is a web-based college portal designed to simplify student services and improve campus experiences through a single platform.
+EduBites is a web-based college student services portal. This repository contains the backend developed using Python and Django REST Framework to manage application data and provide APIs for the frontend.
 
 🚀 Features
 
-- Events: View college events and updates.
-- Canteen: Browse food items and place orders.
-- Library: Explore available books.
-- Pad Requests: Submit and manage student requests.
-- Announcements: View important college announcements.
-- User Interface: Responsive and user-friendly design.
+- User Authentication
+- College Events Management
+- Canteen Orders Management
+- Library Management
+- Student Pad Requests
+- Announcements Management
+- REST API Integration
+- MySQL Database Integration
 
 🛠️ Technologies Used
 
-- React.js
-- JavaScript
-- HTML5
-- CSS3
-- Bootstrap
+- Python
+- Django
+- Django REST Framework
+- MySQL
+- REST APIs
 
-🔗 Related Repository
+📂 Frontend Repository
 
-- Backend: https://github.com/Abineshmtech/edubites-BE
+https://github.com/Abineshmtech/edubites-FE
+
+💻 Backend Repository
+
+https://github.com/Abineshmtech/edubites-BE
 
 👨‍💻 Project
 
